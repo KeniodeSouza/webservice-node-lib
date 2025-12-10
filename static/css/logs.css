@@ -1,0 +1,296 @@
+
+
+*{
+
+    box-sizing: border-box;
+
+    padding: 0;
+
+    margin: 0;
+
+}
+
+
+
+body{
+
+    margin: 5px 10px;
+
+}
+
+
+
+#logContent .header {
+
+    background-color: #e5e8ff;
+
+    font-family: "BancoDoBrasil Textos";
+
+    font-style: normal;
+
+    font-weight: 500;
+
+    font-size: 20px;
+
+    line-height: 160%;
+
+    color: #465eff;
+
+    border: 1px solid black;
+
+}
+
+
+
+#logContent .header th {
+
+    padding-left: 5px;
+
+    background-color: #e5e8ff;
+
+    font-family: "BancoDoBrasil Textos";
+
+    font-style: normal;
+
+    font-weight: 500;
+
+    font-size: 20px;
+
+    line-height: 160%;
+
+    color: #465eff;
+
+    padding: 5px 10px;
+
+    border: 1px solid #465eff;
+
+}
+
+
+
+#logContent .bodytr td {
+
+    border: 1px solid black;
+
+    padding: 5px 10px;
+
+}
+
+
+
+a {
+
+    text-decoration: none;
+
+    color: black;
+
+}
+
+
+
+.pagination {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 10px;
+
+}
+
+
+
+.pagination button {
+
+    padding: 5px 10px;
+
+    margin: 0 5px;
+
+    cursor: pointer;
+
+    font-family: "BancoDoBrasil Textos";
+
+    font-size: 16px;
+
+}
+
+
+
+.pagination button.disabled {
+
+    cursor: not-allowed;
+
+    opacity: 0.5;
+
+}
+
+
+
+.items-per-page {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-bottom: 10px;
+
+    font-family: "BancoDoBrasil Textos";
+
+    font-size: 16px;
+
+}
+
+
+
+.items-per-page select {
+
+    margin-left: 5px;
+
+    padding: 5px;
+
+}
+
+
+
+.info{
+
+    color: #54DCFC;
+
+}
+
+
+
+.info::before{
+
+    content: "";
+
+    background-color: #54DCFC;
+
+    width: 15px;
+
+    height: 15px;
+
+    border-radius: 50%;
+
+    display: block;
+
+    float: left;
+
+}
+
+
+
+.warn{
+
+    color: #FFF38F;
+
+}
+
+
+
+.warn::before{
+
+    content: "";
+
+    background-color: #FFF38F;
+
+    width: 15px;
+
+    height: 15px;
+
+    border-radius: 50%;
+
+    display: block;
+
+    float: left;
+
+}
+
+
+
+.error{
+
+    color: #FF6E91;
+
+}
+
+
+
+.error::before{
+
+    content: "";
+
+    background-color: #FF6E91;
+
+    width: 15px;
+
+    height: 15px;
+
+    border-radius: 50%;
+
+    display: block;
+
+    float: left;
+
+}
+
+.div-menu {
+    width: 100%;
+    max-width: 20vw;
+}
+
+.div-menu-titulo {
+    background-color: #e5e8ff;
+    padding-left: 10px;
+    font-family: 'BancoDoBrasil Textos';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 160%;
+    color: #465eff;
+    padding: 7px 10px 7px;
+    border-radius: 10px 10px 0 0;
+}
+
+.div-menu-caixa {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    padding-top: 5px;
+    display: flex;
+    gap: 5px;
+    flex-direction: column;
+    border: 1px solid black;
+}
+
+.div-menu-itens {
+    border-bottom: 1px solid black;
+    padding: 5px;
+}
+
+.div-conteudo {
+    margin-left: 20px;
+    width: 100%;
+}
+
+.div-conteudo-titulo {
+    background-color: #e5e8ff;
+    padding-left: 10px;
+    font-family: 'BancoDoBrasil Textos';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 160%;
+    color: #465eff;
+    padding: 7px 10px 7px;
+    border-radius: 10px 10px 0 0;
+}
+
+.div-paginacao {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
